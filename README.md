@@ -12,4 +12,4 @@ Repositório oficial de arquivos e recursos da marca **NIATS**.
 
 ## Uso
 
-Os arquivos deste repositório devem ser utilizados de acordO com as diretrizes de identidade visual da marca.
+Os arquivos deste repositório devem ser utilizados de acordo com as diretrizes de identidade visual da marca.

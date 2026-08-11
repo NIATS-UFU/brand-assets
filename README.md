@@ -6,8 +6,8 @@ Repositório oficial de arquivos e recursos da marca **NIATS**.
 
 ### Logo principal
 
-[SVG](./logo/primary/logo.svg) ·
-[PNG](./logo/primary/logo.png) ·
+[JPG](./logo/primary/logo_wo_backgrund.jpg) ·
+[PNG](./logo/primary/logo_wo_backgrund.png) ·
 [PDF](./logo/primary/logo.pdf)
 
 ## Uso

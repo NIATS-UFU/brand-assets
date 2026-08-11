@@ -20,9 +20,9 @@ Este manual tem como objetivo documentar e orientar as diferentes possibilidades
 
 | Cor | HEX | RGB |
 |---|---|---|
-| azul | `#4A6089` | `0, 0, 0` |
+| azul marinho | `#4A6089` | `0, 0, 0` |
 | branco | `#FFFFFF` | `255, 255, 255` |
-| cinza | `#E8E9EA` | `232, 233, 234` |
+| cinza claro | `#E8E9EA` | `232, 233, 234` |
 | preto | `#231F20` | `35, 31, 32` |
 
 

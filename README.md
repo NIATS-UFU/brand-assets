@@ -28,7 +28,10 @@ Este manual tem como objetivo documentar e orientar as diferentes possibilidades
 
 ## Uso
 
-Os arquivos deste repositório devem ser utilizados de acordo com as diretrizes de identidade visual da marca.
+* Os arquivos deste repositório devem ser utilizados de acordo com as diretrizes de identidade visual da marca.
+
+* É permitida a utilização da logomarca de forma isolada, especialmente em aplicações como marcas-d’água. Entretanto, recomenda-se que a marca seja utilizada preferencialmente acompanhada da sigla, de modo a reforçar sua identificação.
+
 
 ## Assinaturas em conjunto com outras marcas institucionais
 

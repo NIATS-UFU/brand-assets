@@ -10,10 +10,11 @@ Este manual tem como objetivo documentar e orientar as diferentes possibilidades
 
 ## Logo
 
-### Logo principal
+### Logo principal 
 
 [JPG](./logo/primary/logo_wo_backgrund.jpg) ·
 [PNG](./logo/primary/logo_wo_backgrund.png) ·
+[SVG](./logo/primary/logo.svg) ·
 [PDF](./logo/primary/logo.pdf)
 
 ## Cores

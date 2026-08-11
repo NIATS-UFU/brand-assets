@@ -4,7 +4,7 @@
   <img src="./logo/primary/logo_wo_backgrund.png" alt="Logo do NIATS" width="150">
 </p>
 
-> A marca NIATS é a forma gráfica única, exclusiva e padronizada para se veicular a identificação Núcleo de Inovação e Avaliação Tecnológica em Saúde (NIATS) da Universidade Federal de Uberlândia (UFU).
+> A marca NIATS é a forma gráfica única, exclusiva e padronizada para se veicular a identificação do Núcleo de Inovação e Avaliação Tecnológica em Saúde (NIATS) da Universidade Federal de Uberlândia (UFU).
 
 
 ## Logo

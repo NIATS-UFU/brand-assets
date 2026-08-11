@@ -29,3 +29,14 @@ Este manual tem como objetivo documentar e orientar as diferentes possibilidades
 ## Uso
 
 Os arquivos deste repositório devem ser utilizados de acordo com as diretrizes de identidade visual da marca.
+
+## Assinaturas em conjunto com outras marcas institucionais
+
+### 1. Autonomia
+
+As marcas utilizadas em conjunto com a marca NIATS devem ter suas respectivas regras e orientações de aplicação integralmente respeitadas. Na ausência de diretrizes específicas para essas marcas, deverão prevalecer as regras e orientações estabelecidas neste manual.
+
+### 2. Conflito
+
+Em caso de conflito entre as regras e orientações de aplicação da marca NIATS e aquelas estabelecidas para outros contextos, prevalecerão as diretrizes definidas neste manual.
+

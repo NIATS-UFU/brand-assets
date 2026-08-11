@@ -17,6 +17,13 @@ Este manual tem como objetivo documentar e orientar as diferentes possibilidades
 [SVG](./logo/primary/logo.svg) ·
 [PDF](./logo/primary/logo.pdf)
 
+## Icons
+
+[ICO](./icons/niats.ico) ·
+[16x16](./icons/niats_162x16.ico) ·
+[32x32](./icons/niats_32x32.ico) ·
+[64x64](./icons/niats_32x32.ico)
+
 ## Cores
 
 | Cor | HEX | RGB |

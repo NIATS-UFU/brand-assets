@@ -15,6 +15,16 @@
 [PNG](./logo/primary/logo_wo_backgrund.png) ·
 [PDF](./logo/primary/logo.pdf)
 
+## Cores
+
+| Cor | HEX | RGB |
+|---|---|---|
+| azul | `#4A6089` | `0, 0, 0` |
+| branco | `#FFFFFF` | `255, 255, 255` |
+| cinza | `#E8E9EA` | `232, 233, 234` |
+| preto | `#231F20` | `35, 31, 32` |
+
+
 ## Uso
 
 Os arquivos deste repositório devem ser utilizados de acordo com as diretrizes de identidade visual da marca.

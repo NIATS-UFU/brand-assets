@@ -12,8 +12,8 @@ Este manual tem como objetivo documentar e orientar as diferentes possibilidades
 
 ### Logo principal 
 
-[JPG](./logo/primary/logo_wo_backgrund.jpg) ·
-[PNG](./logo/primary/logo_wo_backgrund.png) ·
+[JPG](./logo/primary/logo.jpg) ·
+[PNG](./logo/primary/logo.png) ·
 [SVG](./logo/primary/logo.svg) ·
 [PDF](./logo/primary/logo.pdf)
 
